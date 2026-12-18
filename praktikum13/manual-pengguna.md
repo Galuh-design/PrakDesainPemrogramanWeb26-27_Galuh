@@ -57,14 +57,18 @@ Alurnya sama dengan Buku: menu **Tambah Anggota** → isi form → tampil di **D
 
 1. Klik menu **Peminjaman Baru**.
 2. Pilih **Anggota** dan **Buku** (hanya buku dengan stok tersedia yang muncul di pilihan), klik **Simpan Peminjaman**.
-   *[Screenshot: form peminjaman]*
+
+   <img width="1193" height="605" alt="image" src="https://github.com/user-attachments/assets/23513c7f-80a6-4b2a-a538-6b3b81be9c3d" />
+
 3. Kembali ke Beranda — kartu "Sedang Dipinjam" bertambah, dan stok buku terkait di Daftar Buku berkurang 1.
 
 ## 5. Mengembalikan Buku
 
 1. Klik menu **Pengembalian**.
 2. Cari transaksi berdasarkan nama anggota atau judul buku (opsional), lalu klik **Kembalikan** pada baris yang sesuai.
-   *[Screenshot: daftar pengembalian]*
+
+   <img width="1186" height="425" alt="image" src="https://github.com/user-attachments/assets/ff5e8fe1-08b9-4bbb-a1df-108f5f368ebe" />
+
 3. Stok buku terkait bertambah kembali 1, dan transaksi hilang dari daftar peminjaman aktif.
 
 ## 6. Melihat Riwayat Peminjaman
@@ -72,7 +76,11 @@ Alurnya sama dengan Buku: menu **Tambah Anggota** → isi form → tampil di **D
 1. Klik menu **Riwayat**.
 2. Pilih nama anggota dari dropdown, klik **Tampilkan**.
 3. Tabel menampilkan seluruh riwayat peminjaman anggota tersebut beserta status (**Dipinjam**/**Selesai**).
-   *[Screenshot: riwayat peminjaman]*
+   
+   <img width="607" height="284" alt="image" src="https://github.com/user-attachments/assets/bbc82be2-b062-452c-b0f6-0150c8cc0685" />
+
+   <img width="850" height="378" alt="image" src="https://github.com/user-attachments/assets/934a352b-e86b-44b4-b393-061f0af3b82c" />
+
 
 ## 7. Logout
 
