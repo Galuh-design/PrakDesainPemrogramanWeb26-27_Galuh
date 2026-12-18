@@ -25,18 +25,28 @@
 
 1. Buka `http://localhost:8000/auth/register.php`.
 2. Isi **Nama**, **Username**, **Password** (minimal 6 karakter), klik **Daftar**.
-   *[Screenshot: form registrasi]*
+
+   <img width="541" height="513" alt="image" src="https://github.com/user-attachments/assets/88319187-31dc-43de-a6e2-126f86f28282" />
+
 3. Setelah berhasil, Anda akan diarahkan ke halaman Login. Masukkan username & password yang baru dibuat, klik **Masuk**.
-   *[Screenshot: form login]*
+
+   <img width="669" height="376" alt="image" src="https://github.com/user-attachments/assets/74101e24-931d-4e98-bdbe-a2e7ecb26f75" />
+
 4. Setelah berhasil login, navbar menampilkan nama petugas dan tombol **Logout**, serta menu tambahan (**Tambah Buku**, **Daftar/Tambah Anggota**, **Peminjaman**) yang tidak terlihat oleh Tamu.
-   *[Screenshot: navbar setelah login]*
+   
+   <img width="1312" height="758" alt="image" src="https://github.com/user-attachments/assets/8cb065bc-fee6-40fa-bc95-d21761e783a1" />
+
 
 ## 2. Mengelola Data Buku
 
 1. Klik menu **Tambah Buku**, isi **Judul**, **Pengarang**, **Tahun**, **ISBN**, **Stok**, **Kategori**, lalu klik **Simpan**.
-   *[Screenshot: form tambah buku]*
+   
+   <img width="617" height="709" alt="image" src="https://github.com/user-attachments/assets/c1d5ca2f-2536-49cb-a23d-04aec9269cad" />
+
 2. Buku baru langsung tampil di **Daftar Buku**. Gunakan kolom pencarian untuk menyaring berdasarkan judul.
-   *[Screenshot: daftar buku]*
+   
+   <img width="959" height="597" alt="image" src="https://github.com/user-attachments/assets/c8302b4d-2619-44d1-ae28-c2a62f230d57" />
+
 3. Klik **Edit** pada baris buku untuk mengubah data, atau **Hapus** untuk menghapus (akan muncul konfirmasi sebelum data benar-benar dihapus).
 
 ## 3. Mengelola Data Anggota
